@@ -11,3 +11,4 @@ Master and slave bot
 |06|should it be user friendly?|yes it should be user friendly|objective|
 |07|what should be the weight of the bot?|within 5 kg|constraint|
 |08|what is the time within which the bot should be ready?|3 months|constraint|
+|09|what indications do you need?|indicate start and completion of drawing|function| 
