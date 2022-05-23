@@ -43,4 +43,4 @@ Design a user-friendly, portable and durable master and slave bot of low cost, o
 |04|Should move in all directions|
 |05|Sense movements of master bot|
 # Problem definition version 1.3:
-Design a user-friendly, portable and durable master and slave bot of low cost, of dimensions within 2x2x2 cubic feet and weigh less than 5 kg with work time of at least 3 hours and should be built within 3 months,
+Design a user-friendly, portable and durable master and slave bot of low cost, of dimensions within 2x2x2 cubic feet and weigh less than 5 kg with work time of at least 3 hours and should be built within 3 months, it should copy drawings, hold pen or pencil, should move in all directions and sense the movements and show indications like start and completion of the process.
